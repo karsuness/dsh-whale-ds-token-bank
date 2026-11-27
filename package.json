@@ -1,0 +1,35 @@
+{
+  "name": "dsh-whale-ds-token-bank",
+  "version": "1.4.1",
+  "private": true,
+  "type": "module",
+  "description": "自动采集 DSH 会话 Token 用量并折算为鲸元，数据保存在本机",
+  "exports": {
+    ".": "./src/plugin.js",
+    "./client": "./client/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "files": [
+    "src",
+    "client",
+    "assets",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ]
+}

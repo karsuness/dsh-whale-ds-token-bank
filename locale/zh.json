@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "鲸元银行",
+    "description": "自动采集 DeepSeek Harness 会话的 Token 用量，按固定汇率换算为鲸元虚拟货币，数据只保存在本机。",
+    "detail": "docs/DETAIL.md"
+  }
+}

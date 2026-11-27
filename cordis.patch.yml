@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-whale-ds-token-bank
+      name: 'dsh-whale-ds-token-bank'
+      config: {}

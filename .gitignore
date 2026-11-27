@@ -21,3 +21,7 @@ coverage/
 .DS_Store
 .idea/
 .vscode/
+
+# 两侧人像是可选资源，仓库不附带（页面在没有这两张图时会自动隐藏）
+assets/side-left.webp
+assets/side-right.webp

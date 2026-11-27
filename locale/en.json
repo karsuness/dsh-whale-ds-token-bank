@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DS Token Bank",
+    "description": "Automatically captures native DeepSeek Harness session token usage, converts it to the JY virtual currency at a fixed rate, and keeps all data in a local file on this machine.",
+    "detail": "docs/DETAIL.md"
+  }
+}
